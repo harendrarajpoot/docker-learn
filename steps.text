@@ -1,0 +1,49 @@
+build docker image
+==================
+
+stop the container 
+cmd: docker stop container id
+
+delete or remove the container from docker
+cmd: docker rm container id
+
+delete or remove image from the docker
+cmd:docker rmi image id
+
+step1: create docker file in parallel of the project name as Dockerfile
+step2: write instruction based on your project
+
+for front end app
+=====================
+# download node image from docker hub
+FROM node
+# set working directory
+WORKDIR /app
+#copy all files to working directory
+COPY . .
+# install dependencies
+RUN npm install
+# expose Vite's development server
+EXPOSE 5173
+# start app
+CMD ["npm", "run", "dev", "--", "--host", "0.0.0.0"]
+
+== for backend app
+=====================
+FROM eclipse-temurin:17-jre
+LABEL authors="Harendra Kumar"
+#working directory inside the container
+WORKDIR /app
+COPY target/spring-boot-docker-0.0.1-SNAPSHOT.jar app.jar
+EXPOSE 8080
+ENTRYPOINT ["java", "-jar", "app.jar"]
+
+step3: create or build image
+
+create image with image name if you dont want to with name remove -t to till end
+cmd: docker build -t image-name .
+
+step 4: run the image in container 
+
+run the image in container, expose port number outside container and conatiner name 
+cmd: docker run -p 8080:8080 --name image id
