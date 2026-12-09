@@ -1,14 +1,6 @@
 build docker image
 ==================
 
-stop the container 
-cmd: docker stop container id
-
-delete or remove the container from docker
-cmd: docker rm container id
-
-delete or remove image from the docker
-cmd:docker rmi image id
 
 step1: create docker file in parallel of the project name as Dockerfile
 step2: write instruction based on your project
@@ -47,3 +39,25 @@ step 4: run the image in container
 
 run the image in container, expose port number outside container and conatiner name 
 cmd: docker run -p 8080:8080 --name image id
+
+
+useful command
+=================
+
+check the contianer running status
+cmd: docker ps
+
+check all the contianer running and stop status
+docker ps -a
+
+check all the images 
+docker image -a
+
+stop the container 
+cmd: docker stop container id
+
+delete or remove the container from docker
+cmd: docker rm container id
+
+delete or remove image from the docker
+cmd:docker rmi image id
