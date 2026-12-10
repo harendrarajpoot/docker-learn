@@ -60,6 +60,9 @@ docker ps -a
 check all the images 
 docker image -a
 
+start docker container
+cmd:docker start conatiner id
+
 stop the container 
 cmd: docker stop container id
 
