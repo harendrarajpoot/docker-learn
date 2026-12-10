@@ -40,6 +40,13 @@ step 4: run the image in container
 run the image in container, expose port number outside container and conatiner name 
 cmd: docker run -p 8080:8080 --name image id
 
+run the image in container in background, expose port number outside container and conatiner name 
+cmd: docker run -d -p 8080:8080 --name image id
+
+run multiple container
+cmd: docker run -d -p 8081:8080 --name image id
+cmd: docker run -d -p 8082:8080 --name image id
+cmd: docker run -d -p 8083:8080 --name image id
 
 useful command
 =================
@@ -55,6 +62,9 @@ docker image -a
 
 stop the container 
 cmd: docker stop container id
+
+restart the conatiner
+cmd: docker restart container-name
 
 delete or remove the container from docker
 cmd: docker rm container id
