@@ -1,0 +1,22 @@
+how to push local image on docker hub or docker registry
+======================================================
+
+step1: create an account on docker hub
+
+step2 : create repository 
+
+step3: create image with name as created repository name
+
+step 4 login docker hub locally 
+cmd: docker login
+
+step 5 authenticate credetails
+
+step 6: push the img
+cmd: docker push harendradocker123/javaapp:tagname
+
+step 7: pull image in other system 
+
+cmd:docker pull harendradocker123/javaapp:01
+
+step 8: then run the image in local container
